@@ -1,0 +1,12 @@
+@font-face {
+	font-family: 'Schnyder S Web';
+	src: url('Schnyder-SDemi-Web.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
+	}
+
+.Schnyder-SDemi-Web {
+	font-family: 'Schnyder S Web';
+	font-weight: 400;
+	font-style: normal;
+	}

@@ -1,0 +1,13 @@
+<svg width="43" height="43" viewBox="0 0 43 43" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<mask id="path-1-inside-1_5083_5677" fill="white">
+<path d="M0.5 13.25C0.5 6.20837 6.20837 0.5 13.25 0.5H29.75C36.7916 0.5 42.5 6.20837 42.5 13.25V29.75C42.5 36.7916 36.7916 42.5 29.75 42.5H13.25C6.20837 42.5 0.5 36.7916 0.5 29.75V13.25Z"/>
+</mask>
+<path d="M13.25 1.5H29.75V-0.5H13.25V1.5ZM41.5 13.25V29.75H43.5V13.25H41.5ZM29.75 41.5H13.25V43.5H29.75V41.5ZM1.5 29.75V13.25H-0.5V29.75H1.5ZM13.25 41.5C6.76065 41.5 1.5 36.2393 1.5 29.75H-0.5C-0.5 37.3439 5.65608 43.5 13.25 43.5V41.5ZM41.5 29.75C41.5 36.2393 36.2393 41.5 29.75 41.5V43.5C37.3439 43.5 43.5 37.3439 43.5 29.75H41.5ZM29.75 1.5C36.2393 1.5 41.5 6.76065 41.5 13.25H43.5C43.5 5.65609 37.3439 -0.5 29.75 -0.5V1.5ZM13.25 -0.5C5.65609 -0.5 -0.5 5.65608 -0.5 13.25H1.5C1.5 6.76065 6.76065 1.5 13.25 1.5V-0.5Z" fill="#D1D7E6" mask="url(#path-1-inside-1_5083_5677)"/>
+<rect width="20" height="12.22" transform="translate(11.5 15.3896)" fill="url(#pattern0_5083_5677)"/>
+<defs>
+<pattern id="pattern0_5083_5677" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_5083_5677" transform="scale(0.0185185 0.030303)"/>
+</pattern>
+<image id="image0_5083_5677" width="54" height="33" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAAhCAYAAACSllj+AAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAEfSURBVHgB7dlBSgMxFAbg/01bOivJRhBEiBuVrvQGHqEgBa/RE0hPUDyCO0GUWXoLXYgUERoQoYhgFhXaznTSlxlaeoQmvG8RyC4/yeJPAkSK/HB0ctUtKRkicORgCeXg6+MxI627qmi3/hAPO53nxwnio/yQGJNZ3sMBYsFZLGei9VzxkVRpnTZUdgbrQ0EIIYQQu6lqHoed3jktMXSARsA4jHEN9L/fH16rdp+3Wy8UeKgtdbufpamKKJRX9d3G9PfN7u13OBtdIgbc7n8+n5437f7g7Fo3UWgEjNdvzCgzEEIIIcRu2mr3dAO4oN8VOY4taNGfcPuog532xrEUYb56mf95fkFVR3TLMSLS9NeWyejeOHJ3iEZ5y/8RZgVRUmJHc52XoQAAAABJRU5ErkJggg=="/>
+</defs>
+</svg>
