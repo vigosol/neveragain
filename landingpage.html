@@ -1662,6 +1662,17 @@
       .header-fixed .hamburger {
         filter: invert(1);
       }
+      .header-fixed {
+    /* When fixed, ensure the background is white/solid */
+    background-color: white !important;
+}
+
+/* Apply safe area padding when the header is fixed/scrolled */
+.header-fixed > div {
+    /* This overrides the inline style above when the class is added */
+    padding-top: calc(env(safe-area-inset-top) + 2.25rem) !important;
+    padding-bottom: 0.75rem !important;
+}
 
       .footer-main {
         gap: 0;
@@ -1893,8 +1904,9 @@
 
 <body class="bg-transparent">
   <div class="overflow-hidden">
-<header class="header-class 2xl:px-8 md:px-6 px-4 top-0 left-0 w-full z_9999 lg:pb-0 pb-3 absolute" id="result-header">
-        <div class="flex items-center justify-between 2xl:px-8 md:px-1" style="padding-top: calc(env(safe-area-inset-top) + 2.25rem);">
+    
+<header class="header-class 2xl:px-8 md:px-6 px-4 top-0 left-0 w-full z_9999 absolute" id="result-header">
+    <div class="flex items-center justify-between 2xl:px-8 md:px-1" style="padding-top: calc(env(safe-area-inset-top) + 2.25rem); padding-bottom: 0.75rem;">
         <div class="flex items-center gap-5 md:gap-14">
           <a href="#"><img src="images/white-logo.svg" alt="" class="black-logo">
             <img src="images/black-logo.svg" alt="" class="white-logo hidden">
@@ -1950,7 +1962,7 @@
       </div>
     </header>
     <section class="lg:px-5 lg:mt-5 relative">
-  <div class="background lg:mt-5 pt_206 mblbg lg:px-0 px-5 hero-img">
+    <div class="background lg:mt-5 pt_206 mblbg lg:px-0 px-5 hero-img">
         <div
           class="max-w_800 mx-auto flex hero-center flex-col sm:items-center items-start h-full md:px-4 relative z_99">
           <div class="input-main md:text-center text-left">
@@ -4614,6 +4626,15 @@
       }, { passive: false });
     })();
 
+  </script>
+  <script>
+    // ...
+// 👉 DESKTOP: Scroll functionality active
+if (window.scrollY > 80) {
+  header.classList.add("header-fixed");
+  header.classList.remove("absolute");
+  header.classList.add("fixed", "top-0", "left-0", "w-full", "z-50", "bg-white"); // Note: bg-white added here
+// ...
   </script>
 </body>
 
